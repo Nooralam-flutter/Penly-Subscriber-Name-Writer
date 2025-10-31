@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "100150995483",
+    "project_id": "penly-90a37",
+    "storage_bucket": "penly-90a37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:100150995483:android:c890b3325236611099a6be",
+        "android_client_info": {
+          "package_name": "com.noor.penly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUr3iDtgEU0821rWqDzh_y8ENG7qjb6oo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
